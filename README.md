@@ -31,9 +31,8 @@ Right now, I work as a **Blockchain Developer at MST Blockchain**, where I build
 
 ```yaml
 name       : Ritik Singh
-based_in   : Pune / Pimpri-Chinchwad, Maharashtra, India
-education  : B.Tech in Computer Science — MIT ADT University (2022–2026)
-day_job    : Blockchain Developer @ MST Blockchain (Masterstroke Technosoft)
+based_in   : Maharashtra, India
+education  : B.Tech in Computer Science
+day_job    : Blockchain Developer
 focus      : Smart Contract Architecture · W3C DIDs · DeFi / DEX · Offensive Security
-side_quest : Founder @ Raastha Foundation (NGO)
 ping_me_on : Solidity · Universal Resolver · Gas Optimization · AppSec & Pentesting
